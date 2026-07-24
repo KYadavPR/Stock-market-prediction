@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Stock Market Analyzer</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📈 AI Stock Market Analyzer</h1>
+
+<div class="search-box">
+
+<input
+id="ticker"
+type="text"
+placeholder="Enter Stock Symbol (e.g. INFY.NS)"
+>
+
+<button onclick="analyzeStock()">
+
+Analyze
+
+</button>
+
+</div>
+
+<div class="card-grid">
+
+<div class="card">
+
+<h3>Current Price</h3>
+
+<p id="price">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Today's Change</h3>
+
+<p id="change">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Prediction</h3>
+
+<p id="prediction">--</p>
+
+</div>
+
+<div class="card">
+
+<h3>Recommendation</h3>
+
+<p id="recommendation">--</p>
+
+</div>
+
+</div>
+
+<div class="indicator-section">
+
+<h2>Technical Indicators</h2>
+
+<table>
+
+<tr>
+
+<td>RSI</td>
+
+<td id="rsi"></td>
+
+</tr>
+
+<tr>
+
+<td>MACD</td>
+
+<td id="macd"></td>
+
+</tr>
+
+<tr>
+
+<td>EMA20</td>
+
+<td id="ema20"></td>
+
+</tr>
+
+<tr>
+
+<td>EMA50</td>
+
+<td id="ema50"></td>
+
+</tr>
+
+<tr>
+
+<td>Bollinger Upper</td>
+
+<td id="upper"></td>
+
+</tr>
+
+<tr>
+
+<td>Bollinger Lower</td>
+
+<td id="lower"></td>
+
+</tr>
+
+<tr>
+
+<td>Support</td>
+
+<td id="support"></td>
+
+</tr>
+
+<tr>
+
+<td>Resistance</td>
+
+<td id="resistance"></td>
+
+</tr>
+
+</table>
+
+</div>
+
+<div id="chart"></div>
+
+<div class="summary">
+
+<h2>AI Recommendation</h2>
+
+<p id="summary"></p>
+
+</div>
+
+<div class="summary">
+
+<h2>Market Sentiment</h2>
+
+<p>
+
+<b>Overall Sentiment:</b>
+
+<span id="sentiment"></span>
+
+</p>
+
+<p>
+
+<b>Score:</b>
+
+<span id="sentiment_score"></span>
+
+</p>
+
+<ul id="headlines"></ul>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
+
