@@ -1,3 +1,4 @@
+
 # 📈 Intelligent Stock Insights
 
 An AI-powered stock market analysis web application built using **Flask**, **Python**, and **Machine Learning**. The application provides real-time stock market insights, technical indicators, AI-based buy/sell recommendations, sentiment analysis, and interactive price visualization.
@@ -244,3 +245,5 @@ If you found this project useful, please consider giving it a ⭐ on GitHub!
 - Add screenshots in the `screenshots/` folder and update the image links if desired.
 
 This README is suitable for a portfolio project and presents the application professionally to recruiters and collaborators.
+
+
